@@ -1,4 +1,4 @@
-* Chain of Responsibility Pattern
+* Chain of Responsibility pattern
 * Value of Nullable and Non-null annotations
 * A bit of Kotlin
 * A bit of JavaPoet
