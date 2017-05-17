@@ -2,4 +2,5 @@
 * Value of Nullable and Non-null annotations
 * A bit of Kotlin
 * A bit of JavaPoet
+* Wrote my first idling-resource
 
