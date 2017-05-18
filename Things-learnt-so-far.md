@@ -3,4 +3,5 @@
 * A bit of Kotlin
 * A bit of JavaPoet
 * Wrote my first idling-resource
+* CountDownLatch for testing asynchronous code
 
