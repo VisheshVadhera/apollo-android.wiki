@@ -5,3 +5,7 @@
 * Wrote my first idling-resource
 * CountDownLatch for testing asynchronous code
 
+From BatteryMetrics:
+
+1. How to write commit messages properly.
+
